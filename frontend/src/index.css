@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@layer utilities {
+    /* Hide scrollbar for Chrome, Safari and Opera */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;  /* IE and Edge */
+        scrollbar-width: none;  /* Firefox */
+      }
+    }
+@font-face {
+    font-family: neu;
+    src: url(../public/fonts/neusanstrial-regular.otf);
+}
+@font-face {
+    font-family: neubook;
+    src: url(../public//fonts/neusanstrial-book.otf);
+}
